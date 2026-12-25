@@ -181,7 +181,7 @@ class Task:
 
         Returns:
             str:
-                The summary fiend content
+                The summary field content
         """
         return trunc(self.summary.format(f=finding), limit=255, suffix="...")
 

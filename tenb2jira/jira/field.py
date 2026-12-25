@@ -168,7 +168,7 @@ class Field:
 
             # datetime values should be returned in a specific format.  Here
             # we attempt to normalize both timestamp and ISO formatted values
-            # info the Jira-specified format.
+            # into the Jira-specified format.
             case "datetime":
                 try:
                     return arrow.get(value).format(DATETIME_FMT)
@@ -177,14 +177,14 @@ class Field:
 
             # datepicker values should be returned in a specific format.  Here
             # we attempt to normalize both timestamp and ISO formatted values
-            # info the Jira-specified format.
+            # into the Jira-specified format.
             case "datepicker":
                 try:
                     return arrow.get(value).format(DATE_FMT)
                 except arrow.parser.ParserError:
                     return arrow.get(int(value)).format(DATE_FMT)
 
-            # For any other value types, we will just bass the value back
+            # For any other value types, we will just pass the value back
             # exactly as we retrieved it.
             case _:
                 return value

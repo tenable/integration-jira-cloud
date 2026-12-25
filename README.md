@@ -81,7 +81,7 @@ The integration will create the following fields into the Jira instance
   following attributes:
   * Tenable Plugin ID
 
-* Vulnerability Instance (Sub-Task Issue-Type) uniqueness is determines by the
+* Vulnerability Instance (Sub-Task Issue-Type) uniqueness is determined by the
   following attributes:
  * Tenable Platform
  * Tenable Plugin ID
