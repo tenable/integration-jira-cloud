@@ -88,7 +88,7 @@ def tvm_merged_data(assets_iter: 'ExportsIterator',
                               ))
         f['integration_pid_updated'] = pid
 
-        # If accepted risks shoudl be flagged as closed, then we will replace
+        # If accepted risks should be flagged as closed, then we will replace
         # the state field with "fixed" if the risk was indeed accepted.
         sevmod = f.get('severity_modification_type')
         if close_accepted and sevmod == 'ACCEPTED':
@@ -107,7 +107,7 @@ def tsc_merged_data(*vuln_iters: 'AnalysisResultsIterator',
     finding in order to make processing easier:
 
         * ``integration_finding_id``: comprised of the fields in vulnUniqueness
-        * ``integration_state``: derrived from the source and previously
+        * ``integration_state``: derived from the source and previously
                                  mitigated fields.
 
     Args:
@@ -117,7 +117,7 @@ def tsc_merged_data(*vuln_iters: 'AnalysisResultsIterator',
     Returns:
         dict:
             Returns the individual findings, flattened and enhanced with the
-            relevent attributes.
+            relevant attributes.
     """
     # This state map tracks the sourcetype and converts it into the TVM base
     # state names.

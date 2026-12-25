@@ -79,7 +79,7 @@ class Jira:
 
     def build_tasks(self):
         """
-        Performs the initial valitaion and linking between the
+        Performs the initial validation and linking between the
         """
         # Collect the fields for the task, feed them into the constructor, and
         # save the task id to the config.
@@ -133,7 +133,7 @@ class Jira:
                 time.sleep(1)
                 project = j.projects.get(config['key'])
                 if counter > 10:
-                    raise ValueError('Jira has not reponded with an '
+                    raise ValueError('Jira has not responded with an '
                                      'appropriate project definition.'
                                      )
         self.project = project
